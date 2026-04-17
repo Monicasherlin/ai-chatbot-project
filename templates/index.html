@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Smart Chatbot</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body class="dark">
+
+<div class="app">
+
+    <!-- Header -->
+    <div class="header">
+        <h2>🤖 Smart Chatbot</h2>
+
+        <div class="controls">
+            <div class="modes">
+                <button id="sweetBtn" class="active" onclick="setPersonality('sweet')">Sweet</button>
+                <button id="rudeBtn" onclick="setPersonality('rude')">Rude</button>
+            </div>
+
+            <button class="theme-btn" onclick="toggleTheme()">🌙</button>
+        </div>
+    </div>
+
+    <!-- Chat -->
+    <div id="chatBox" class="chat-box"></div>
+
+    <!-- Input -->
+    <div class="input-area">
+        <input type="text" id="input" placeholder="Type a message...">
+        <button onclick="sendMessage()">➤</button>
+    </div>
+
+</div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
